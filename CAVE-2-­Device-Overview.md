@@ -1,4 +1,4 @@
 The CAVE 2 is a large­scale virtual reality environment developed at UIC and licensed by Mechdyne. The CAVE 2 is approximately 24 feet in diameter and 8 feet tall, containing 72 seamless passive 3D panels (cite). The CAVE 2 has 18 “nodes” or computers that each drive 4 monitors. These 18 nodes are controlled by a master node. Infrared cameras located around the circumference of the CAVE 2 detect certain patterns in 3D space. These patterns are made as “trackers” that can be placed on certain objects, for example the user’s 3D glasses, so the CAVE knows where the user and can adjust to image accordingly. Users can also interact with the
-CAVE using PS3 controllers. The CAVE 2 is used by researchers around the world to collaborate, visualize data, and explore virtual reality.!
+CAVE using PS3 controllers. The CAVE 2 is used by researchers around the world to collaborate, visualize data, and explore virtual reality.
 
 [Picture of the CAVE 2 at UIC's Electronic Visualization Laboratory](https://www.evl.uic.edu/resizedImages/1280x720-_ljl1499.jpg)
